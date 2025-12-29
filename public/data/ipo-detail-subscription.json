@@ -1,0 +1,20 @@
+[
+    {
+        "category": "Qualified Institutional Buyers (QIB)",
+        "times": "18.75",
+        "applications": "1,25,000",
+        "percentage": 95
+    },
+    {
+        "category": "Non-Institutional Investors (NII)",
+        "times": "8.50",
+        "applications": "85,000",
+        "percentage": 75
+    },
+    {
+        "category": "Retail Individual Investors (RII)",
+        "times": "6.25",
+        "applications": "2,50,000",
+        "percentage": 65
+    }
+]

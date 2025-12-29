@@ -1,0 +1,30 @@
+[
+    {
+        "id": "1",
+        "title": "Link Intime Portal",
+        "description": "Check allotment status directly on Link Intime website",
+        "url": "https://linkintime.co.in/ipo/public-issues.html",
+        "icon": "LinkIcon"
+    },
+    {
+        "id": "2",
+        "title": "KFin IPO Status",
+        "description": "Access KFin Technologies IPO allotment portal",
+        "url": "https://ris.kfintech.com/ipostatus/",
+        "icon": "LinkIcon"
+    },
+    {
+        "id": "3",
+        "title": "Bigshare Allotment",
+        "description": "View allotment details on Bigshare Services",
+        "url": "https://www.bigshareonline.com/ipo_Allotment.aspx",
+        "icon": "LinkIcon"
+    },
+    {
+        "id": "4",
+        "title": "NSE IPO Watch",
+        "description": "Track IPO listings and allotments on NSE",
+        "url": "https://www.nseindia.com/market-data/ipo-watch",
+        "icon": "LinkIcon"
+    }
+]

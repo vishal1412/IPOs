@@ -1,0 +1,28 @@
+[
+    {
+        "label": "Total Applications",
+        "value": "2,45,678",
+        "icon": "DocumentTextIcon",
+        "trend": "+12.5%",
+        "trendDirection": "up"
+    },
+    {
+        "label": "Allotment Rate",
+        "value": "34.2%",
+        "icon": "ChartPieIcon",
+        "trend": "-2.3%",
+        "trendDirection": "down"
+    },
+    {
+        "label": "Active IPOs",
+        "value": "23",
+        "icon": "BuildingOfficeIcon",
+        "trend": "+5",
+        "trendDirection": "up"
+    },
+    {
+        "label": "Avg Processing Time",
+        "value": "2.8 days",
+        "icon": "ClockIcon"
+    }
+]

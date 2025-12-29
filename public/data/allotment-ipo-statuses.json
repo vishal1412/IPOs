@@ -1,0 +1,38 @@
+[
+    {
+        "id": "1",
+        "companyName": "Tech Innovations Ltd",
+        "registrar": "Link Intime India",
+        "allotmentDate": "25/12/2025",
+        "status": "Allotted",
+        "applicationNumber": "APP123456789",
+        "panNumber": "ABCDE1234F",
+        "sharesApplied": 100,
+        "sharesAllotted": 100,
+        "refundAmount": "0"
+    },
+    {
+        "id": "2",
+        "companyName": "Green Energy Solutions",
+        "registrar": "KFin Technologies",
+        "allotmentDate": "24/12/2025",
+        "status": "Not Allotted",
+        "applicationNumber": "APP987654321",
+        "panNumber": "FGHIJ5678K",
+        "sharesApplied": 150,
+        "sharesAllotted": 0,
+        "refundAmount": "75,000"
+    },
+    {
+        "id": "3",
+        "companyName": "Digital Finance Corp",
+        "registrar": "Bigshare Services",
+        "allotmentDate": "26/12/2025",
+        "status": "Processing",
+        "applicationNumber": "APP456789123",
+        "panNumber": "KLMNO9012P",
+        "sharesApplied": 200,
+        "sharesAllotted": 0,
+        "refundAmount": ""
+    }
+]

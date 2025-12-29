@@ -1,0 +1,44 @@
+[
+    {
+        "title": "IPO Listings Dashboard",
+        "description": "Real-time tracking and filtering of all IPOs with actionable status updates",
+        "icon": "ChartBarIcon",
+        "href": "/ipo-listings-dashboard",
+        "color": "bg-primary"
+    },
+    {
+        "title": "IPO Calendar",
+        "description": "Timeline-based view of market activity with subscription status monitoring",
+        "icon": "CalendarIcon",
+        "href": "/ipo-calendar",
+        "color": "bg-secondary"
+    },
+    {
+        "title": "Allotment Status",
+        "description": "Direct access to registrar portals with automated linking and status checking",
+        "icon": "CheckCircleIcon",
+        "href": "/allotment-status-center",
+        "color": "bg-success"
+    },
+    {
+        "title": "IPO Details",
+        "description": "Comprehensive company profiles with financial data and investment insights",
+        "icon": "DocumentTextIcon",
+        "href": "/ipo-detail-pages",
+        "color": "bg-trust-builder"
+    },
+    {
+        "title": "Advisory Services",
+        "description": "Professional IPO listing services with consultation booking and expert guidance",
+        "icon": "UserGroupIcon",
+        "href": "/advisory-services",
+        "color": "bg-advisory-orange"
+    },
+    {
+        "title": "Market Analytics",
+        "description": "Data-driven insights on market participants and historical performance trends",
+        "icon": "PresentationChartLineIcon",
+        "href": "/ipo-listings-dashboard",
+        "color": "bg-brand-secondary"
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Draft Red Herring Prospectus",
+        "type": "PDF",
+        "size": "4.2 MB",
+        "url": "https://example.com/drhp.pdf"
+    },
+    {
+        "name": "Red Herring Prospectus",
+        "type": "PDF",
+        "size": "4.5 MB",
+        "url": "https://example.com/rhp.pdf"
+    },
+    {
+        "name": "Basis of Allotment",
+        "type": "PDF",
+        "size": "850 KB",
+        "url": "https://example.com/allotment.pdf"
+    },
+    {
+        "name": "Financial Statements FY24",
+        "type": "PDF",
+        "size": "2.1 MB",
+        "url": "https://example.com/financials.pdf"
+    }
+]

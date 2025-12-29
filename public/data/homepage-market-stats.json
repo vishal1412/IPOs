@@ -1,0 +1,30 @@
+[
+    {
+        "label": "Total IPOs This Year",
+        "value": "142",
+        "change": "+18%",
+        "trend": "up",
+        "icon": "ChartBarIcon"
+    },
+    {
+        "label": "Average Subscription",
+        "value": "8.5x",
+        "change": "+2.3x",
+        "trend": "up",
+        "icon": "TrendingUpIcon"
+    },
+    {
+        "label": "Total Amount Raised",
+        "value": "\u20b91.2L Cr",
+        "change": "+24%",
+        "trend": "up",
+        "icon": "CurrencyRupeeIcon"
+    },
+    {
+        "label": "Listing Gains Average",
+        "value": "32%",
+        "change": "-5%",
+        "trend": "down",
+        "icon": "ArrowTrendingUpIcon"
+    }
+]

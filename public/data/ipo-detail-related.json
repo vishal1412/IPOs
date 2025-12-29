@@ -1,0 +1,32 @@
+[
+    {
+        "id": "ipo-002",
+        "name": "CloudNet Systems",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_19ab67d91-1766829775134.png",
+        "logoAlt": "CloudNet Systems logo with cloud and network icon design",
+        "sector": "Cloud Services",
+        "status": "Open",
+        "gmp": "\u20b962",
+        "subscription": "8.5x"
+    },
+    {
+        "id": "ipo-003",
+        "name": "DataCore Analytics",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_18898e499-1765209332110.png",
+        "logoAlt": "DataCore Analytics logo with data visualization elements",
+        "sector": "Data Analytics",
+        "status": "Upcoming",
+        "gmp": "\u20b945",
+        "subscription": "N/A"
+    },
+    {
+        "id": "ipo-004",
+        "name": "SecureNet Technologies",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_1ec9cf1fc-1766593769462.png",
+        "logoAlt": "SecureNet Technologies logo with security shield design",
+        "sector": "Cybersecurity",
+        "status": "Closed",
+        "gmp": "\u20b995",
+        "subscription": "15.2x"
+    }
+]

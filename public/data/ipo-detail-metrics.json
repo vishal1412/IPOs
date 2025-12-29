@@ -1,0 +1,24 @@
+[
+    {
+        "label": "Issue Price",
+        "value": "\u20b9285-300",
+        "icon": "CurrencyRupeeIcon"
+    },
+    {
+        "label": "Market Cap",
+        "value": "\u20b94,500 Cr",
+        "icon": "BuildingOffice2Icon"
+    },
+    {
+        "label": "Minimum Investment",
+        "value": "\u20b915,000",
+        "icon": "BanknotesIcon"
+    },
+    {
+        "label": "Expected Return",
+        "value": "+28.33%",
+        "icon": "ArrowTrendingUpIcon",
+        "trend": "up",
+        "trendValue": "+85"
+    }
+]

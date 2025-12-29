@@ -1,0 +1,46 @@
+[
+    {
+        "id": "link-intime",
+        "name": "Link Intime India",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_194a8587e-1766829774015.png",
+        "logoAlt": "Link Intime India logo with blue and white corporate branding",
+        "website": "https://linkintime.co.in",
+        "activeIPOs": 8,
+        "totalIPOs": 156,
+        "avgProcessingTime": "2-3 days",
+        "lastUpdated": "27/12/2025 09:45"
+    },
+    {
+        "id": "kfin",
+        "name": "KFin Technologies",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_1597e39a6-1766829775745.png",
+        "logoAlt": "KFin Technologies logo with modern tech-focused design",
+        "website": "https://kfintech.com",
+        "activeIPOs": 6,
+        "totalIPOs": 142,
+        "avgProcessingTime": "2-4 days",
+        "lastUpdated": "27/12/2025 09:30"
+    },
+    {
+        "id": "bigshare",
+        "name": "Bigshare Services",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_141795313-1766829774845.png",
+        "logoAlt": "Bigshare Services logo with professional corporate identity",
+        "website": "https://bigshareonline.com",
+        "activeIPOs": 5,
+        "totalIPOs": 98,
+        "avgProcessingTime": "3-4 days",
+        "lastUpdated": "27/12/2025 09:15"
+    },
+    {
+        "id": "cameo",
+        "name": "Cameo Corporate Services",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_1a357d0dc-1766829773472.png",
+        "logoAlt": "Cameo Corporate Services logo with elegant business design",
+        "website": "https://cameoindia.com",
+        "activeIPOs": 4,
+        "totalIPOs": 87,
+        "avgProcessingTime": "3-5 days",
+        "lastUpdated": "27/12/2025 09:00"
+    }
+]

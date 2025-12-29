@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "companyName": "Tata Technologies Limited",
+        "status": "Open"
+    },
+    {
+        "id": "2",
+        "companyName": "Jio Financial Services",
+        "status": "Upcoming"
+    },
+    {
+        "id": "3",
+        "companyName": "Bajaj Housing Finance",
+        "status": "Open"
+    },
+    {
+        "id": "4",
+        "companyName": "Hyundai Motor India",
+        "status": "Upcoming"
+    },
+    {
+        "id": "5",
+        "companyName": "Swiggy Limited",
+        "status": "Open"
+    },
+    {
+        "id": "6",
+        "companyName": "FirstCry (Brainbees Solutions)",
+        "status": "Closed"
+    },
+    {
+        "id": "7",
+        "companyName": "Go Digit General Insurance",
+        "status": "Open"
+    },
+    {
+        "id": "8",
+        "companyName": "Ola Electric Mobility",
+        "status": "Upcoming"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "year": "FY22",
+        "revenue": 450,
+        "profit": 85,
+        "ebitda": 120
+    },
+    {
+        "year": "FY23",
+        "revenue": 620,
+        "profit": 125,
+        "ebitda": 175
+    },
+    {
+        "year": "FY24",
+        "revenue": 850,
+        "profit": 180,
+        "ebitda": 245
+    }
+]

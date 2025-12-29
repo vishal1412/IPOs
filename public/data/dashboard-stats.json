@@ -1,0 +1,34 @@
+[
+    {
+        "label": "Total Active IPOs",
+        "value": "47",
+        "change": "+8 this week",
+        "trend": "up",
+        "icon": "ChartBarIcon",
+        "bgColor": "bg-primary"
+    },
+    {
+        "label": "Open for Subscription",
+        "value": "12",
+        "change": "+3 today",
+        "trend": "up",
+        "icon": "BanknotesIcon",
+        "bgColor": "bg-success"
+    },
+    {
+        "label": "Upcoming This Month",
+        "value": "18",
+        "change": "+5 scheduled",
+        "trend": "up",
+        "icon": "CalendarIcon",
+        "bgColor": "bg-warning"
+    },
+    {
+        "label": "Avg. Subscription",
+        "value": "14.2x",
+        "change": "+2.3x vs last month",
+        "trend": "up",
+        "icon": "ArrowTrendingUpIcon",
+        "bgColor": "bg-advisory-orange"
+    }
+]

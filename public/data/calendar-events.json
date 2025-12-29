@@ -1,0 +1,85 @@
+[
+    {
+        "id": "1",
+        "companyName": "TechVision Solutions Ltd",
+        "status": "open",
+        "segment": "mainboard",
+        "eventType": "opening",
+        "date": "2025-12-27",
+        "priceRange": "\u20b9245-\u20b9260",
+        "lotSize": 57,
+        "subscriptionStatus": "2.45x subscribed"
+    },
+    {
+        "id": "2",
+        "companyName": "GreenEnergy Power Corp",
+        "status": "open",
+        "segment": "mainboard",
+        "eventType": "closing",
+        "date": "2025-12-29",
+        "priceRange": "\u20b9180-\u20b9195",
+        "lotSize": 75,
+        "subscriptionStatus": "1.87x subscribed"
+    },
+    {
+        "id": "3",
+        "companyName": "FinTech Innovations Pvt Ltd",
+        "status": "upcoming",
+        "segment": "sme",
+        "eventType": "opening",
+        "date": "2026-01-02",
+        "priceRange": "\u20b995-\u20b9105",
+        "lotSize": 120
+    },
+    {
+        "id": "4",
+        "companyName": "Healthcare Plus Systems",
+        "status": "allotment",
+        "segment": "mainboard",
+        "eventType": "allotment",
+        "date": "2025-12-30",
+        "priceRange": "\u20b9320-\u20b9340",
+        "lotSize": 44
+    },
+    {
+        "id": "5",
+        "companyName": "Smart Logistics Network",
+        "status": "listed",
+        "segment": "mainboard",
+        "eventType": "listing",
+        "date": "2026-01-03",
+        "priceRange": "\u20b9275-\u20b9290",
+        "lotSize": 51
+    },
+    {
+        "id": "6",
+        "companyName": "Digital Marketing Hub Ltd",
+        "status": "upcoming",
+        "segment": "sme",
+        "eventType": "opening",
+        "date": "2026-01-05",
+        "priceRange": "\u20b968-\u20b975",
+        "lotSize": 200
+    },
+    {
+        "id": "7",
+        "companyName": "Renewable Resources Corp",
+        "status": "closed",
+        "segment": "mainboard",
+        "eventType": "closing",
+        "date": "2025-12-26",
+        "priceRange": "\u20b9410-\u20b9435",
+        "lotSize": 34,
+        "subscriptionStatus": "3.21x subscribed"
+    },
+    {
+        "id": "8",
+        "companyName": "AI Solutions India Pvt Ltd",
+        "status": "upcoming",
+        "segment": "mainboard",
+        "eventType": "opening",
+        "date": "2026-01-08",
+        "priceRange": "\u20b9550-\u20b9580",
+        "lotSize": 25
+    }
+]

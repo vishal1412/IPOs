@@ -1,0 +1,74 @@
+[
+    {
+        "id": "1",
+        "companyName": "Tata Technologies Limited",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_141f26489-1764921184450.png",
+        "logoAlt": "Tata Technologies company logo with blue and silver corporate branding on white background",
+        "sector": "Technology",
+        "priceRange": "\u20b9475 - \u20b9500",
+        "gmp": "\u20b9125",
+        "gmpPercentage": 25,
+        "subscriptionStatus": "3.2x",
+        "status": "Open"
+    },
+    {
+        "id": "2",
+        "companyName": "Bajaj Housing Finance",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_1274028ec-1766829774987.png",
+        "logoAlt": "Bajaj Housing Finance logo featuring modern building architecture in blue tones",
+        "sector": "Financial Services",
+        "priceRange": "\u20b966 - \u20b970",
+        "gmp": "\u20b918",
+        "gmpPercentage": 26,
+        "subscriptionStatus": "16.8x",
+        "status": "Open"
+    },
+    {
+        "id": "3",
+        "companyName": "Swiggy Limited",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_142ccba44-1764663452443.png",
+        "logoAlt": "Swiggy food delivery service logo with orange and white branding",
+        "sector": "Food Delivery",
+        "priceRange": "\u20b9371 - \u20b9390",
+        "gmp": "\u20b945",
+        "gmpPercentage": 12,
+        "subscriptionStatus": "1.8x",
+        "status": "Open"
+    },
+    {
+        "id": "4",
+        "companyName": "Hyundai Motor India",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_1ffa85744-1764722704844.png",
+        "logoAlt": "Hyundai Motor India logo with silver H emblem on blue automotive background",
+        "sector": "Automobile",
+        "priceRange": "\u20b91,865 - \u20b91,960",
+        "gmp": "\u20b9280",
+        "gmpPercentage": 14,
+        "subscriptionStatus": "Upcoming",
+        "status": "Upcoming"
+    },
+    {
+        "id": "5",
+        "companyName": "Go Digit General Insurance",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_1c8fcc153-1766829773514.png",
+        "logoAlt": "Go Digit Insurance logo with digital shield icon in blue and green colors",
+        "sector": "Insurance",
+        "priceRange": "\u20b9275 - \u20b9290",
+        "gmp": "\u20b965",
+        "gmpPercentage": 22,
+        "subscriptionStatus": "4.5x",
+        "status": "Open"
+    },
+    {
+        "id": "6",
+        "companyName": "Ola Electric Mobility",
+        "logo": "https://img.rocket.new/generatedImages/rocket_gen_img_17d40bdab-1765089807705.png",
+        "logoAlt": "Ola Electric logo featuring green lightning bolt on black electric vehicle background",
+        "sector": "Electric Vehicles",
+        "priceRange": "\u20b972 - \u20b976",
+        "gmp": "\u20b922",
+        "gmpPercentage": 29,
+        "subscriptionStatus": "Upcoming",
+        "status": "Upcoming"
+    }
+]
